@@ -1,0 +1,7 @@
+{
+  "name": "RNLT Labs Auto Versioning (Conventional Commits)",
+  "description": "Automatically bump version based on conventional commit messages (feat:, fix:, BREAKING CHANGE)",
+  "iconName": "package",
+  "categories": ["Automation", "Deployment"],
+  "filePatterns": ["package.json$"]
+}

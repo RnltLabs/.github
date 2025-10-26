@@ -1,0 +1,7 @@
+{
+  "name": "RNLT Labs Auto Versioning (PR Labels)",
+  "description": "Automatically bump version based on PR labels (release:major, release:minor, release:patch)",
+  "iconName": "package",
+  "categories": ["Automation", "Deployment"],
+  "filePatterns": ["package.json$"]
+}
